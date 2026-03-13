@@ -1,0 +1,15 @@
+# unignore in file picker and global search
+!.gitignore
+!.env
+!.ignore
+
+# ignore these files and folders
+.gitattributes
+.github/
+
+node_modules
+
+vendor
+cache
+
+venv
